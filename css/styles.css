@@ -644,16 +644,17 @@ section { padding: var(--gap-xl) 0; }
   display: block;
 }
 .certifications-note {
-  max-width: 640px;
-  margin: 2rem auto 0;
+  max-width: 610px;
+  margin: 2.75rem auto 0;
   text-align: center;
-  font-size: 0.85rem;
+  font-size: 0.72rem;
   line-height: 1.6;
   color: var(--text-muted);
+  opacity: 0.8;
 }
 @media (max-width: 900px) {
   .certifications { margin-top: 3rem; padding-top: 2.25rem; }
-  .certifications-note { margin-top: 1.5rem; font-size: 0.8rem; }
+  .certifications-note { margin-top: 2rem; font-size: 0.7rem; }
   .certifications-list { gap: 1.75rem 2.25rem; justify-content: center; }
   .certifications-list li { height: 62px; }
   .certifications-list img { max-width: 100px; }
