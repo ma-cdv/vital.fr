@@ -643,8 +643,17 @@ section { padding: var(--gap-xl) 0; }
   object-fit: contain;
   display: block;
 }
+.certifications-note {
+  max-width: 640px;
+  margin: 2rem auto 0;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
 @media (max-width: 900px) {
   .certifications { margin-top: 3rem; padding-top: 2.25rem; }
+  .certifications-note { margin-top: 1.5rem; font-size: 0.8rem; }
   .certifications-list { gap: 1.75rem 2.25rem; justify-content: center; }
   .certifications-list li { height: 62px; }
   .certifications-list img { max-width: 100px; }
